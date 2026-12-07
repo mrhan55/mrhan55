@@ -3,6 +3,7 @@
 > Homelab, tooling, Networking, dan otomasi kecil yang dipakai sehari-hari.
 
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
+![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -34,7 +35,7 @@ Helper CLI untuk mengelola Custom Provider (CPS) dan `AGENTS.md` pada
 
 ## Dukungan sistem
 
-Linux (Proxmox LXC, Debian, Ubuntu, Arch, Fedora, Alpine) · Windows (WSL) · macOS (Homebrew) · Android (Termux)
+Proxmox VE · OpenWrt · Linux (Debian, Ubuntu, Arch, Fedora, Alpine) · Windows (WSL) · macOS (Homebrew) · Android (Termux)
 
 ---
 
