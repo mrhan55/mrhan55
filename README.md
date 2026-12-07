@@ -9,15 +9,32 @@
 
 ## Proyek
 
-| Repo | Keterangan | Status |
-| --- | --- | --- |
-| [**Hermes-Tools**](https://github.com/mrhan55/Hermes-Tools) | CLI helper untuk mengelola Custom Provider (CPS) dan file aturan proyek pada [Hermes Agent](https://github.com/NousResearch/hermes-agent) | [![Tests](https://github.com/mrhan55/Hermes-Tools/actions/workflows/tests.yml/badge.svg)](https://github.com/mrhan55/Hermes-Tools/actions/workflows/tests.yml) |
-| [**OpenCode-Tools**](https://github.com/mrhan55/OpenCode-Tools) | CLI helper untuk mengelola Custom Provider (CPS) dan `AGENTS.md` pada [OpenCode](https://opencode.ai) | [![Tests](https://github.com/mrhan55/OpenCode-Tools/actions/workflows/tests.yml/badge.svg)](https://github.com/mrhan55/OpenCode-Tools/actions/workflows/tests.yml) |
+### [Hermes Tools](https://github.com/mrhan55/Hermes-Tools)
 
-## Yang sedang dikerjakan
+Helper CLI untuk mengelola Custom Provider (CPS) dan file aturan proyek pada
+[Hermes Agent](https://github.com/NousResearch/hermes-agent).
 
-- CLI kecil yang menyelesaikan satu masalah dengan rapi: stdlib saja, test nyata, CI hijau.
-- Otomasi homelab di Proxmox LXC.
+[![Release](https://img.shields.io/github/v/release/mrhan55/Hermes-Tools?style=flat-square&label=release)](https://github.com/mrhan55/Hermes-Tools/releases)
+[![Tests](https://github.com/mrhan55/Hermes-Tools/actions/workflows/tests.yml/badge.svg)](https://github.com/mrhan55/Hermes-Tools/actions/workflows/tests.yml)
+
+### [OpenCode Tools](https://github.com/mrhan55/OpenCode-Tools)
+
+Helper CLI untuk mengelola Custom Provider (CPS) dan `AGENTS.md` pada
+[OpenCode](https://opencode.ai).
+
+[![Release](https://img.shields.io/github/v/release/mrhan55/OpenCode-Tools?style=flat-square&label=release)](https://github.com/mrhan55/OpenCode-Tools/releases)
+[![Tests](https://github.com/mrhan55/OpenCode-Tools/actions/workflows/tests.yml/badge.svg)](https://github.com/mrhan55/OpenCode-Tools/actions/workflows/tests.yml)
+
+## Prinsip kerja
+
+- **Stdlib saja.** Tanpa dependensi eksternal, tanpa `pip install`.
+- **Test nyata.** Setiap fitur punya test yang benar-benar dijalankan, bukan sekadar klaim.
+- **Aman untuk data.** Penulisan config bersifat atomik, backup otomatis, dan secret tidak pernah masuk ke file config.
+- **Update mandiri.** Pengguna tidak perlu membuka GitHub untuk mendapat versi terbaru.
+
+## Dukungan sistem
+
+Linux (Proxmox LXC, Debian, Ubuntu, Arch, Fedora, Alpine) · Windows (WSL) · macOS (Homebrew) · Android (Termux)
 
 ---
 
