@@ -1,4 +1,4 @@
-# netmedia
+# NETMEDIA
 
 > Homelab, tooling, Networking, dan otomasi kecil yang dipakai sehari-hari.
 
