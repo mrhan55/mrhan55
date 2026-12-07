@@ -1,6 +1,6 @@
 # netmedia
 
-> Homelab, tooling, dan otomasi kecil yang dipakai sehari-hari.
+> Homelab, tooling, Networking, dan otomasi kecil yang dipakai sehari-hari.
 
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
